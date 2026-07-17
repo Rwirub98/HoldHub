@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HubHold</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">HubHold</h1>
+  <p class="subtitle">Your orders · tap one to see tracking</p>
+  <div style="text-align:center; margin-bottom:32px;">
+    <a href="dashboard.html" class="dash-link">View Hub Dashboard →</a>
+  </div>
+
+  <div class="order-list" id="orderList"></div>
+
+  <div class="phone" id="detailPanel" style="display:none;">
+    <div class="screen">
+      <div class="app-header">
+        <div class="eyebrow">Tracking</div>
+        <h2 id="orderName">—</h2>
+      </div>
+      <div class="content">
+        <div class="order-card">
+          <div class="name" id="orderId">—</div>
+          <div class="choice-row">
+            <button class="choice" id="btnCombine">Combine with pending</button>
+            <button class="choice" id="btnReady">Deliver as ready</button>
+          </div>
+        </div>
+        <div class="section-label">Tracking</div>
+        <div class="track" id="track"></div>
+        <div class="eta-card">
+          <div class="eyebrow" id="etaLabel">Live estimate</div>
+          <div class="big" id="etaText">—</div>
+          <div class="note" id="etaNote">—</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
